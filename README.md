@@ -1,89 +1,55 @@
-<div align="center">
+# zeyxx
 
-# zeyxx · κυνικός
+**Cybersecurity · Linux Systems · Rust · AI Infrastructure**
 
-**Cybersecurity & Systems Engineer · Autonomous AI Agents · Low-Layer Rust Runtimes**
+Bachelor 3 cybersecurity student in France, seeking an apprenticeship in cybersecurity, application security, technical audit, SecOps or Linux systems engineering.
 
-*"Truth flows upward; intent flows downward. Liveness flows only from read-back proof."*
+My technical interests include operating systems, infrastructure security, distributed systems and AI agent runtimes.
 
-[![Status](https://img.shields.io/badge/Status-B3%20Cybersecurity-blue?style=flat-square)](#)
-[![Focus](https://img.shields.io/badge/Focus-Rust%20%7C%20Linux%20Substrate%20%7C%20AI%20Agents-orange?style=flat-square)](#)
-[![Open To](https://img.shields.io/badge/Open%20to-Apprenticeship%20%2F%20Roles-brightgreen?style=flat-square)](#)
+## Selected projects
 
-</div>
+### CYNIC — Rust/Linux infrastructure
 
----
+Private research and development project focused on controlled execution and infrastructure observation.
 
-### 👨‍💻 About Me
+- Linux system observation, cgroup isolation and bounded process execution.
+- Proxmox integration and WireGuard state observation.
+- Research into capability-based authorization, resource budgets and agent delegation.
 
-Currently entering **Bachelor 3 in Cybersecurity** in France.  
-My engineering focus centers on **low-layer systems, autonomous agent runtimes, and protocol security** — bridging deterministic Linux substrates with modern AI agent architectures:
+The project is experimental and under development. [CYNIC-legacy](https://github.com/zeyxx/CYNIC-legacy) contains earlier Python and MCP experiments.
 
-- 🦀 **Low-Layer Systems (Rust & Linux)**: Substrate observation (cgroups, PSI pressure metrics, /proc), domain-pure kernels, memory-bounded execution, and state machine replication (SMR).
-- 🤖 **Autonomous AI Agents & Inference**: Native transport adapters, reverse-engineered SSE streaming, Model Context Protocol (MCP) gateways, and fractal delegation.
-- 🛡️ **Security, Proofs & Bounds**: Causal authorization chains, capability-based mandates, cryptographic attestation, WireGuard mesh topologies, and smart contract protocol analysis.
+### [GASdf](https://github.com/zeyxx/GASdf)
 
-*Open to apprenticeship (alternance), internships, high-impact engineering projects, and technical collaborations.*
+Solana transaction relay and TypeScript SDK project, including atomic transaction construction, integrity checks and Rust program code.
 
----
+### [hermes-antigravity](https://github.com/zeyxx/hermes-antigravity)
 
-### 🚀 Featured Systems & Projects
+Experimental Python inference-provider integration for Hermes Agent, including OAuth 2.0 PKCE, SSE, tool-call translation and regression tests. Unofficial integration; see the repository's usage and risk disclaimer.
 
-#### 1. [hermes-antigravity](https://github.com/zeyxx/hermes-antigravity)
-> **Google Antigravity / Cloud Code Assist inference provider plugin for [Hermes Agent](https://github.com/NousResearch/hermes-agent)**
-- **Native Plugin Architecture**: Wires directly into Hermes Agent's provider registry, CLI, and `/model` picker without core tree modifications.
-- **Zero API Keys Needed**: Integrated Google OAuth 2.0 PKCE flow unlocking consumer/student **Gemini Pro**, **Gemini Advanced**, and **Google One AI** subscriptions directly in Hermes.
-- **Full Agentic Wire Engine**: Bidirectional JSON schema tool-calling, Server-Sent Events (SSE) streaming with live reasoning/thinking token display (`delta.reasoning_content`), and automatic endpoint failover.
-- **Dynamic Catalog**: Live discovery of 30+ models on Google infrastructure (`gemini-3.8-flash-tiered`, `gemini-3.7-flash`, `gemini-2.5-pro`, `claude-3-7-sonnet`, `claude-opus-4-6-thinking`).
+### [github-chronology](https://github.com/zeyxx/github-chronology)
 
-#### 2. [CYNIC](https://github.com/zeyxx/CYNIC) *(Sovereign Core — In Active Industrialization)*
-> **Sovereign low-layer Rust runtime, infrastructure coordinator & autonomous multi-agent membrane**
-- **4-Layer Substrate Observation**: Strict abstraction layers across CPU, memory, disk, and network (`Physical` → `Volume/Logical` → `Usage` → `Pressure/PSI`). Absent layers are reported as explicit unknowns, never fabricated.
-- **Causal Dependency Chain & Deterministic SMR**:
-  ```text
-  Constituent → Identity → Mandate & Bounds → Quota → Workload Admission
-        → Bounded Action (ArgvRunner) → Read-Back Observation → Outcome Proof
-        → Deterministic Ledger Commit (WAL + Embedded SQLite)
-  ```
-  *No action without mandate. No state transition without empirical read-back proof.*
-- **Fleet & Node Orchestration**: Rust-native bounded LXC/QEMU bridges, Proxmox provider adapters, Synapse WireGuard mesh networking, and deterministic DNS.
-- **Fractal Agent Recursion**: Hierarchical agent delegation envelopes with monotonic capability inheritance, bounded action budgets, and MCP integration across host, build, inference, and fleet planes.
-- **Sovereign Infrastructure**: Self-hosted git authority on private Forgejo mesh instances, air-gapped from cloud vendor lock-in.
+Experimental tooling for Git and GitHub history acquisition, evidence provenance and reproducible analysis.
 
-#### 3. [GASdf](https://github.com/zeyxx/GASdf)
-> **Decentralized transaction fee settlement on Solana**
-- Protocol tooling enabling transaction fee settlement across diverse SPL tokens.
+## Security research and open-source contributions
 
----
+- **Percolator / Solana:** two security reports with maintainer-documented upstream resolutions ([#63](https://github.com/aeyakovenko/percolator/issues/63), [CLI #79](https://github.com/aeyakovenko/percolator-cli/issues/79)). The fixes were implemented upstream by the maintainers.
+- **HolDex:** merged contributions involving API protections, distributed coordination, Ed25519 signatures, CI and tests ([#2](https://github.com/sollama58/HolDex/pull/2), [#5](https://github.com/sollama58/HolDex/pull/5), [#6](https://github.com/sollama58/HolDex/pull/6)).
 
-### 🛠️ Core Engineering Stack
+## Technical areas
 
-```text
-Systems & Runtime : Rust (Tokio, Axum, Serde) · Linux Substrate (cgroups, PSI, /proc) · Bash
-Virtualization    : QEMU · LXC · Docker · Proxmox VE · Bounded Process Sandboxing
-Networking & Mesh : WireGuard (Synapse Mesh) · CoreDNS · Tailscale · TCP/IP · HTTP/SSE
-Protocols & Auth  : Model Context Protocol (MCP) · OAuth 2.0 PKCE · SMR/WAL · Ed25519
-AI Agent Tooling  : Hermes Agent · llama.cpp · SSE Transports · Tool Calling Engines
-Blockchain & Web3 : Solana / Anchor · SPL Tokens · RPC Infrastructure
-```
+| Area | Technologies and topics |
+| --- | --- |
+| Security | Code review, vulnerability research, API security, adversarial testing, OAuth 2.0 |
+| Systems | Linux, Rust, Bash, cgroups, /proc, systemd |
+| Infrastructure | Proxmox, LXC, Docker, WireGuard, TCP/IP, DNS |
+| Software engineering | Python, TypeScript, SQL, Git, CI/CD, automated tests |
+| AI infrastructure | MCP, SSE, inference adapters, bounded agent execution |
 
----
+## Engineering approach
 
-### 🏛️ The Coherence Pattern
+- Define scope, authority and execution constraints before making changes.
+- Verify outcomes through observable system state and reproducible tests.
+- Distinguish implemented features, verified behavior and research objectives.
+- Use AI-assisted development with critical review, traceable changes and explicit attribution.
 
-Every mutation across systems must strictly obey the closed-loop convergence law:
-
-```text
-desired state → observe → reconcile → bounded action → read-back proof
-                         ↘ retain only explicit, machine-readable evidence
-```
-
-> `φ distrusts φ` — No claim of convergence or safety is accepted without verifiable, machine-readable proof.
-
----
-
-<div align="center">
-
-*France · φ⁻¹ = 61.8%*
-
-</div>
+[LinkedIn](https://linkedin.com/in/titouancorneloup)
