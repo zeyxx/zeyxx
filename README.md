@@ -51,5 +51,3 @@ Experimental tooling for Git and GitHub history acquisition, evidence provenance
 - Verify outcomes through observable system state and reproducible tests.
 - Distinguish implemented features, verified behavior and research objectives.
 - Use AI-assisted development with critical review, traceable changes and explicit attribution.
-
-[LinkedIn](https://linkedin.com/in/titouancorneloup)
